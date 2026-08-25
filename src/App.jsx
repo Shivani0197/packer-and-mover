@@ -7,34 +7,14 @@ import Contact from "./pages/Contact";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route path="/" element={<Home />} />
-
-        <Route
-          path="/packers-movers-bangalore"
-          element={<CityPage city="Bangalore" />}
-        />
-
-        <Route
-          path="/packers-movers-delhi"
-          element={<CityPage city="Delhi" />}
-        />
-
-        <Route
-          path="/packers-movers-mumbai"
-          element={<CityPage city="Mumbai" />}
-        />
-
-        <Route
-          path="/advertise-with-us"
-          element={<Advertise />}
-        />
-
-        <Route
-          path="/contact"
-          element={<Contact />}
-        />
+        <Route path="/packers-movers-bangalore" element={<CityPage city="Bangalore" />} />
+        <Route path="/packers-movers-delhi" element={<CityPage city="Delhi" />} />
+        <Route path="/packers-movers-mumbai" element={<CityPage city="Mumbai" />} />
+        <Route path="/advertise-with-us" element={<Advertise />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </BrowserRouter>
   );
